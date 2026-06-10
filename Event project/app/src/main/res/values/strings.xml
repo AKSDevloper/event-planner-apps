@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Event Planner</string>
+    <string name="greeting_hi">Hi! 👋</string>
+    <string name="plan_event_sub">Let\'s plan your perfect event 💜</string>
+    <string name="search_hint">Search for services or vendors...</string>
+    <string name="hero_title">Plan. Book. Celebrate!</string>
+    <string name="hero_desc">All your event needs,\nall in one place.</string>
+    <string name="plan_event_btn">Plan Your Event →</string>
+    <string name="hero_image_desc">Plan Book Celebrate Illustration</string>
+    <string name="browse_categories">Browse Categories</string>
+    <string name="view_all">View All</string>
+    <string name="upcoming_events">Your Upcoming Events</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_bookings">Bookings</string>
+    <string name="nav_plan_event">Plan Event</string>
+    <string name="nav_messages">Messages</string>
+    <string name="nav_profile">Profile</string>
+    <string name="menu_desc">Menu</string>
+    <string name="notification_desc">Notifications</string>
+    <string name="profile_desc">Profile Picture</string>
+</resources>

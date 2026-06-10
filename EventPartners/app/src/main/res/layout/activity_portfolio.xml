@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="@drawable/epi"
+    tools:context=".PortfolioActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/portfolioTitleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="sans-serif-medium"
+            android:text="Complete Portfolio"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp"
+            android:layout_marginBottom="20dp" />
+
+        <EditText
+            android:id="@+id/portfolioBusinessName"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:textColor="#000000"
+            android:hint="Business / Vendor Name"
+            android:textColorHint="#757575"
+            android:paddingHorizontal="16dp"
+            android:background="@android:drawable/editbox_background_normal"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/portfolioServices"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:textColor="#000000"
+            android:hint="Services (e.g. Catering, Decor, DJ)"
+            android:textColorHint="#757575"
+            android:paddingHorizontal="16dp"
+            android:background="@android:drawable/editbox_background_normal"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/portfolioPhone"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:textColor="#000000"
+            android:hint="Contact Number"
+            android:textColorHint="#757575"
+            android:inputType="phone"
+            android:paddingHorizontal="16dp"
+            android:background="@android:drawable/editbox_background_normal"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="12dp" />
+
+        <EditText
+            android:id="@+id/portfolioLocation"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:textColor="#000000"
+            android:hint="Location / City"
+            android:textColorHint="#757575"
+            android:paddingHorizontal="16dp"
+            android:background="@android:drawable/editbox_background_normal"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnSavePortfolio"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:text="SAVE &amp; CONTINUE"
+            android:backgroundTint="#4CAF50"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/btnBackToLogin"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Back to Login"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:padding="8dp" />
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

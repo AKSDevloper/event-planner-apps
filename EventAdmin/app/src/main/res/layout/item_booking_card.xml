@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:layout_marginTop="12dp"
+    android:layout_marginBottom="12dp">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="3dp"
+        app:cardBackgroundColor="#FFFFFF">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="54dp"
+                    android:layout_height="54dp"
+                    app:cardCornerRadius="27dp"
+                    app:cardElevation="0dp"
+                    app:cardBackgroundColor="#F3E5F5">
+                    <ImageView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:padding="14dp"
+                        android:src="@android:drawable/btn_star_big_on"
+                        app:tint="#6200EE" />
+                </androidx.cardview.widget.CardView>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_weight="1"
+                    android:layout_marginStart="16dp">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="EVENT TYPE"
+                        android:textColor="#757575"
+                        android:textSize="10sp"
+                        android:textStyle="bold" />
+                    <TextView
+                        android:id="@+id/cardEventName"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Event Name"
+                        android:textColor="#6200EE"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardStatusBadge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    app:cardCornerRadius="6dp"
+                    app:cardElevation="0dp"
+                    app:cardBackgroundColor="#FFF3E0">
+                    <TextView
+                        android:id="@+id/cardHeaderStatus"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="PENDING"
+                        android:textColor="#E65100"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:paddingStart="8dp"
+                        android:paddingEnd="8dp"
+                        android:paddingTop="4dp"
+                        android:paddingBottom="4dp" />
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginBottom="12dp">
+
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Booking ID" android:textSize="11sp" android:textColor="#757575"/>
+                    <TextView android:id="@+id/cardBookingId" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:textSize="12sp" android:textStyle="bold" android:textColor="#212121" android:ellipsize="end" android:maxLines="1" android:layout_marginTop="2dp"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="12dp">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Client Username" android:textSize="11sp" android:textColor="#757575"/>
+                    <TextView android:id="@+id/cardClientUsername" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:textSize="12sp" android:textStyle="bold" android:textColor="#212121" android:layout_marginTop="2dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Services Requested by Client" android:textSize="11sp" android:textColor="#757575" android:textStyle="bold" android:layout_marginBottom="4dp"/>
+            <LinearLayout
+                android:id="@+id/cardServicesContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginBottom="12dp"
+                android:background="#F5F5F5"
+                android:padding="8dp" />
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Scheduled Date:" android:textSize="12sp" android:textColor="#757575"/>
+                <TextView android:id="@+id/cardEventDate" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:textSize="12sp" android:textColor="#212121" android:gravity="end" android:textStyle="bold"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Venue Location:" android:textSize="12sp" android:textColor="#757575"/>
+                <TextView android:id="@+id/cardEventLocation" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:textSize="12sp" android:textColor="#212121" android:gravity="end" android:textStyle="bold"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Expected Guests:" android:textSize="12sp" android:textColor="#757575"/>
+                <TextView android:id="@+id/cardGuests" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:textSize="12sp" android:textColor="#212121" android:gravity="end" android:textStyle="bold"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                <TextView android:layout_width="120dp" android:layout_height="wrap_content" android:text="Budget Segment:" android:textSize="12sp" android:textColor="#757575"/>
+                <TextView android:id="@+id/cardBudget" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="-" android:textSize="12sp" android:textColor="#212121" android:gravity="end" android:textStyle="bold"/>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="0.5dp" android:background="#E0E0E0" android:layout_marginBottom="12dp"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="6dp">
+                <TextView android:id="@+id/cardPhone" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Phone: -" android:textSize="12sp" android:textColor="#424242" android:ellipsize="end" android:maxLines="1"/>
+                <TextView android:id="@+id/cardEmail" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Email: -" android:textSize="12sp" android:textColor="#424242" android:ellipsize="end" android:maxLines="1"/>
+            </LinearLayout>
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="14dp">
+                <TextView android:id="@+id/cardTheme" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Theme: -" android:textSize="12sp" android:textColor="#424242" android:ellipsize="end" android:maxLines="1"/>
+                <TextView android:id="@+id/cardTotalPrice" android:layout_width="0dp" android:layout_height="wrap_content" android:text="Total: ₹0" android:textSize="13sp" android:textColor="#6200EE" android:textStyle="bold" android:layout_weight="1" android:gravity="end"/>
+            </LinearLayout>
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/cardBtnAction"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:text="MANAGE ALLOTMENTS"
+                android:textColor="#FFFFFF"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:background="@android:drawable/btn_default"
+                android:backgroundTint="#6200EE" />
+
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

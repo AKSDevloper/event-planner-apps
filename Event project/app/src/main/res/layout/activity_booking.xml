@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FAFAFA">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="24dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Book an Event Planner"
+                android:textColor="#311B92"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Plan your perfect event with our expert team."
+                android:textColor="#424242"
+                android:textSize="15sp"
+                android:layout_marginBottom="16dp" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardCornerRadius="14dp"
+                app:cardElevation="2dp"
+                app:cardBackgroundColor="#FFFFFF">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Event Details"
+                        android:textColor="#111111"
+                        android:textSize="18sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="12dp" />
+
+                    <EditText
+                        android:id="@+id/eventNameInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:hint="Name of the Event (e.g. Birthday, Wedding)"
+                        android:background="@android:drawable/editbox_background_normal"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="12dp"
+                        android:textSize="16sp"
+                        android:textColor="#111111"
+                        android:textColorHint="#616161"
+                        android:layout_marginBottom="12dp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:weightSum="2"
+                        android:layout_marginBottom="12dp">
+
+                        <EditText
+                            android:id="@+id/eventDateInput"
+                            android:layout_width="0dp"
+                            android:layout_height="50dp"
+                            android:layout_weight="1"
+                            android:layout_marginEnd="6dp"
+                            android:hint="Select date"
+                            android:focusable="false"
+                            android:clickable="true"
+                            android:background="@android:drawable/editbox_background_normal"
+                            android:paddingStart="12dp"
+                            android:paddingEnd="12dp"
+                            android:textSize="16sp"
+                            android:textColor="#111111"
+                            android:textColorHint="#616161" />
+
+                        <EditText
+                            android:id="@+id/eventLocationInput"
+                            android:layout_width="0dp"
+                            android:layout_height="50dp"
+                            android:layout_weight="1"
+                            android:layout_marginStart="6dp"
+                            android:hint="Enter location"
+                            android:background="@android:drawable/editbox_background_normal"
+                            android:paddingStart="12dp"
+                            android:paddingEnd="12dp"
+                            android:textSize="16sp"
+                            android:textColor="#111111"
+                            android:textColorHint="#616161" />
+                    </LinearLayout>
+
+                    <EditText
+                        android:id="@+id/eventGuestsInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:hint="Number of Guests (Optional)"
+                        android:inputType="number"
+                        android:background="@android:drawable/editbox_background_normal"
+                        android:paddingStart="12dp"
+                        android:paddingEnd="12dp"
+                        android:textSize="16sp"
+                        android:textColor="#111111"
+                        android:textColorHint="#616161"
+                        android:layout_marginBottom="12dp" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Budget Range"
+                        android:textColor="#111111"
+                        android:textSize="15sp"
+                        android:textStyle="bold"
+                        android:layout_marginBottom="6dp" />
+
+                    <Spinner
+                        android:id="@+id/budgetRangeSpinner"
+                        android:layout_width="match_parent"
+                        android:layout_height="50dp"
+                        android:background="@android:drawable/btn_default"
+                        android:layout_marginBottom="14dp" />
+
+                    <EditText
+                        android:id="@+id/eventNotesInput"
+                        android:layout_width="match_parent"
+                        android:layout_height="90dp"
+                        android:hint="Share any special requirements or notes..."
+                        android:gravity="top|start"
+                        android:padding="12dp"
+                        android:background="@android:drawable/editbox_background_normal"
+                        android:textSize="16sp"
+                        android:textColor="#111111"
+                        android:textColorHint="#616161" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Select Services"
+                android:textColor="#111111"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Choose the services you need for your event"
+                android:textColor="#424242"
+                android:textSize="14sp"
+                android:layout_marginBottom="12dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="2"
+                    android:layout_marginBottom="14dp">
+                    <CheckBox android:id="@+id/cbCatering" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Catering\n(Delicious options)" android:textSize="15sp" android:textColor="#111111" android:textStyle="bold" />
+                    <CheckBox android:id="@+id/cbDj" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="DJ / Music\n(Sound setup)" android:textSize="15sp" android:textColor="#111111" android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="2"
+                    android:layout_marginBottom="14dp">
+                    <CheckBox android:id="@+id/cbDecoration" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Decoration\n(Themed decor)" android:textSize="15sp" android:textColor="#111111" android:textStyle="bold" />
+                    <CheckBox android:id="@+id/cbSound" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Sound System\n(High quality)" android:textSize="15sp" android:textColor="#111111" android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="2"
+                    android:layout_marginBottom="14dp">
+                    <CheckBox android:id="@+id/cbLighting" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Lighting\n(Stage lighting)" android:textSize="15sp" android:textColor="#111111" android:textStyle="bold" />
+                    <CheckBox android:id="@+id/cbPhotography" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Photography\n(Capture moments)" android:textSize="15sp" android:textColor="#111111" android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="2"
+                    android:layout_marginBottom="14dp">
+                    <CheckBox android:id="@+id/cbVideography" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Videography\n(Pro coverage)" android:textSize="15sp" android:textColor="#111111" android:textStyle="bold" />
+                    <CheckBox android:id="@+id/cbStage" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Stage &amp; Setup\n(Backdrop)" android:textSize="15sp" android:textColor="#111111" android:textStyle="bold" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:weightSum="2"
+                    android:layout_marginBottom="24dp">
+                    <CheckBox android:id="@+id/cbEntertainment" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Entertainment\n(Live acts)" android:textSize="15sp" android:textColor="#111111" android:textStyle="bold" />
+                    <CheckBox android:id="@+id/cbOther" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Other Services\n(More requests)" android:textSize="15sp" android:textColor="#111111" android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnSubmitBooking"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:backgroundTint="#7E57C2"
+                android:text="Next"
+                android:textColor="#FFFFFF"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Space
+                android:layout_width="match_parent"
+                android:layout_height="24dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>

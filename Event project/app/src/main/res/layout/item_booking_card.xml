@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="16dp"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="3dp"
+    app:cardBackgroundColor="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Event Name Title -->
+        <TextView
+            android:id="@+id/cardEventTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Wedding Ceremony"
+            android:textColor="#311B92"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Event Date & Location Details -->
+        <TextView
+            android:id="@+id/cardEventDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="June 15, 2026 | Grand Palace Hall"
+            android:textColor="#666666"
+            android:textSize="13sp" />
+
+        <!-- Booking Progress Status -->
+        <TextView
+            android:id="@+id/cardStatusText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:text="Status: Pending Approval"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="4dp"
+            android:background="@android:drawable/editbox_background_normal" />
+
+    </LinearLayout>
+</androidx.cardview.widget.CardView>

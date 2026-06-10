@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "619179477426",
+    "project_id": "event-plannerog",
+    "storage_bucket": "event-plannerog.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:619179477426:android:6db881e2569b9e68b27cab",
+        "android_client_info": {
+          "package_name": "com.example.eventplanner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPW79swylwzN8YVm_DgBIi8wRF9hXSPSU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
